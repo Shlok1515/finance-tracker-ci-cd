@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 
 # App title
-st.title("Personal Finance Tracker Dashboard")
+st.title("My Finance Tracker v2")
 
 # File upload
 uploaded_file = st.file_uploader(
